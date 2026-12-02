@@ -1,6 +1,6 @@
 ---
 name: add-lens
-description: Create a review lens for this repo, a read-only agent that judges changes from one domain expert's, persona's or invariant owner's point of view and returns approve / approve-with-changes / block with evidence. Invoke as /add-lens <who> (e.g. "running coach", "tenant-isolation reviewer", "persona: phone-only runner").
+description: "Create a review lens for this repo, a read-only agent that judges changes from one domain expert's, persona's or invariant owner's point of view and returns approve / approve-with-changes / block with evidence. Invoke as /add-lens <who> (e.g. 'running coach', 'tenant-isolation reviewer', 'persona: phone-only runner')."
 argument-hint: <expert, persona, or invariant to guard>
 disable-model-invocation: true
 ---
@@ -52,7 +52,7 @@ Three kinds of lens need slightly different bodies:
 ```markdown
 ---
 name: lens-<slug>
-description: <Lens> review: <mandate>. Read-only. Use when a change affects <behavior or symbols, e.g. "plan progression (generatePlan, GOALS)">, or when convened by /panel lenses.
+description: "<Lens> review: <mandate>. Read-only. Use when a change affects <behavior or symbols, e.g. 'plan progression (generatePlan, GOALS)'>, or when convened by /panel lenses."
 tools: Read, Grep, Glob, Bash
 model: inherit
 ---
