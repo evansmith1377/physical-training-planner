@@ -1,6 +1,6 @@
 {
   "source": "evansmith1377/claude-seed",
-  "commit": "dba1c78c6f2df3d765c591c9aa35c63bd8d16df2",
+  "commit": "c03c2582abdcaafca7dd7a00be7a476d908e354a",
   "seededAt": "2026-10-30",
   "capabilities": {
     "roster-lenses": {
@@ -44,8 +44,7 @@
       ],
       "placeholders": {},
       "adaptations": [
-        "allow pytest -q, python scripts/csp_hash.py (and --check) and python scripts/screenshots.py by exact command",
-        "autoCompactWindow 400000 and the README Auto-compact part at the end of the section, taken ahead of claude-seed's matching change (after v2026.12.02)"
+        "allow pytest -q, python scripts/csp_hash.py (and --check) and python scripts/screenshots.py by exact command"
       ],
       "files": {
         ".claude/settings.json#permissions": "sha256:4d31a5fe043ed65ddf2ccac3b7fe464eb8cd6e489c93fc230f9686975c1dcf8d",
