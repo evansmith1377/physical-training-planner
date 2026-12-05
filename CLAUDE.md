@@ -13,7 +13,7 @@ docs/                   README screenshots (not deployed)
 scripts/csp_hash.py     keeps the CSP script hash in sync
 scripts/screenshots.py  regenerates og-image and screenshots
 tests/                  pytest + Playwright suite
-.github/workflows/      ci.yml (PRs), deploy.yml (main → Pages)
+.github/workflows/      ci.yml (PRs, while RUN_HEAVY_CI is true), deploy.yml (main → Pages)
 .github/rulesets/       main.json (branch ruleset; import in repo settings)
 ```
 
@@ -94,7 +94,7 @@ Apply these expert lenses yourself during design and review; changes don't wait 
 
 ## Verifying changes
 
-Run `pytest -q` (see README → Development for setup). CI runs the same suite on every PR and before each deploy.
+Run `pytest -q` (see README → Development for setup). CI runs the same suite before each deploy, and on a PR only while the repository variable `RUN_HEAVY_CI` is `true`. A skipped `test` still satisfies the ruleset, so run `pytest -q` before merging and say so in the PR, or run one branch's suite with `gh workflow run ci.yml --ref <branch>`. To turn heavy CI on: `gh variable set RUN_HEAVY_CI --body true`.
 
 Tests can't judge visual polish. For layout changes, also look at the page at phone width, in dark mode, and in print preview. If the UI changed noticeably, run `python scripts/screenshots.py`.
 
