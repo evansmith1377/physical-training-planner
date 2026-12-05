@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   test:
+    # Heavy CI: PR runs only when RUN_HEAVY_CI is true; publishing runs always run.
+    if: ${{ github.event_name != 'pull_request' || vars.RUN_HEAVY_CI == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
