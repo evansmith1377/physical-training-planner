@@ -1,7 +1,7 @@
 {
   "source": "evansmith1377/claude-seed",
   "commit": "fd719b8e99620dc51f1ac7be3820fcd1999b26db",
-  "seededAt": "2026-12-05",
+  "seededAt": "2026-12-07",
   "capabilities": {
     "roster-lenses": {
       "members": [
@@ -312,6 +312,21 @@
         ".claude/skills/grilling/LICENSE": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
         ".claude/skills/grilling/agents/openai.yaml": "sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b",
         ".claude/README.md": "sha256:c58890ae5b25641e57e716c394122b4a25dc637a87eabd2c9a675cf28279a74a"
+      }
+    },
+    "stack-web-frontend": {
+      "members": [],
+      "variant": null,
+      "placeholders": {},
+      "adaptations": [
+        "placed before Review lenses: the repo has no house-style fragment",
+        "skipped as covered by Hard constraints and Front-end conventions: Platform first, CSP, innerHTML, color tokens, third-party requests, Playwright waits",
+        "framework bullet: index.html served as written by GitHub Pages, no build step; Vite named as the fallback",
+        "WCAG bullet adds light, dark and print and points at the axe checks in tests/",
+        "one-line lead naming the sections that cover the skipped bullets"
+      ],
+      "files": {
+        "CLAUDE.md": "sha256:b081e95f5cef238a120d54145da893746f8e480afac31336fc983b74960fbf4c"
       }
     }
   }
