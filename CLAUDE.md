@@ -47,6 +47,20 @@ To add a setting: add it to `FIELDS` and the form markup, read it in `readCfg`, 
 - Layout: `.cal-wrap` is a size container. Below 46rem (screen only) the table becomes stacked cards; print always uses the table. Portrait print tightening lives under `body.print-portrait`.
 - Print pagination: each guide topic is wrapped in `<div class="topic">` (heading plus its content), which print keeps on one page. Wrap any new topic the same way. Phase rows don't break from the week after them.
 
+<!-- seed:stack-web-frontend -->
+## Web front end
+
+The Hard constraints and Front-end conventions above cover the CSP, untrusted
+input, color tokens, third-party requests and modern-web-guidance. Two more:
+
+- **No framework or build step.** `index.html` is the app, served by GitHub
+  Pages as written. If that ever has to change, Vite (no framework or
+  React), never Next.js, Svelte, SvelteKit or another Vercel product.
+- **WCAG 2.2 AA is part of done.** Every screen works by keyboard, has a
+  visible focus ring and respects reduced motion, in light, dark and print.
+  The axe checks in `tests/` report no serious violations.
+<!-- /seed:stack-web-frontend -->
+
 ## Review lenses
 
 Design, build, test and review every change through each lens that applies, not only the obvious one. Each lens adds questions on top of the Hard constraints above.
